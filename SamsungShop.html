@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samsung Shop - Phones</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #0b0e14;
+            color: #f3f6fc;
+        }
+
+        header {
+            background-color: #131823;
+            padding: 16px 24px;
+            border-bottom: 2px solid #263044;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+            color: #6ea0ff;
+        }
+
+        header p {
+            margin: 2px 0 0 0;
+            font-size: 13px;
+            color: #98a4b8;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #d6deeb;
+            font-weight: bold;
+            font-size: 14px;
+            margin-left: 18px;
+        }
+
+        nav a:hover {
+            color: #6ea0ff;
+            text-decoration: underline;
+        }
+
+        .banner {
+            background-color: #151c2b;
+            text-align: center;
+            padding: 36px 18px;
+            border-bottom: 1px solid #232c3f;
+        }
+
+        .banner h2 {
+            margin: 0 0 8px 0;
+            font-size: 28px;
+            color: #8cb4ff;
+        }
+
+        .banner p {
+            margin: 0 0 18px 0;
+            font-size: 15px;
+            color: #a9b5c9;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #2563eb;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 9px 18px;
+            border-radius: 6px;
+            border: none;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+        }
+
+        .btn:active {
+            background-color: #1e40af;
+        }
+
+        section {
+            max-width: 1050px;
+            margin: 0 auto;
+            padding: 30px 18px;
+        }
+
+        h2.heading {
+            margin: 0 0 18px 0;
+            font-size: 22px;
+            color: #8cb4ff;
+            border-bottom: 2px solid #232c3f;
+            padding-bottom: 6px;
+        }
+
+        .grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #131823;
+            border: 1px solid #263044;
+            border-radius: 8px;
+            width: 260px;
+            padding: 12px;
+            text-align: center;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            border-color: #2563eb;
+        }
+
+        .card img {
+            width: 100%;
+            height: 185px;
+            object-fit: cover;
+            border-radius: 6px;
+            background-color: #1b2231;
+            display: block;
+        }
+
+        .card img.contain {
+            object-fit: contain;
+            background-color: #ffffff;
+            padding: 8px;
+        }
+
+        .card h3 {
+            margin: 10px 0 4px 0;
+            font-size: 16px;
+            color: #f3f6fc;
+        }
+
+        .card p.info {
+            margin: 0 0 8px 0;
+            font-size: 13px;
+            color: #98a4b8;
+        }
+
+        .price {
+            margin: 0 0 10px 0;
+            font-size: 16px;
+            font-weight: bold;
+            color: #6ea0ff;
+        }
+
+        .card .btn {
+            padding: 7px 14px;
+            font-size: 13px;
+        }
+
+        .reviews-box {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
+        }
+
+        .review {
+            background-color: #131823;
+            border: 1px solid #263044;
+            border-left: 4px solid #2563eb;
+            border-radius: 6px;
+            padding: 16px;
+            width: 300px;
+        }
+
+        .review p {
+            margin: 0 0 10px 0;
+            font-size: 14px;
+            line-height: 1.5;
+            color: #c8d2e3;
+        }
+
+        .review h4 {
+            margin: 0;
+            font-size: 14px;
+            color: #8cb4ff;
+        }
+
+        footer {
+            background-color: #131823;
+            color: #98a4b8;
+            text-align: center;
+            padding: 16px;
+            font-size: 13px;
+            border-top: 2px solid #263044;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div>
+            <h1>Samsung Shop</h1>
+            <p>Galaxy smartphones &amp; everyday tech</p>
+        </div>
+        <nav>
+            <a href="#phones">Phones</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="banner">
+        <h2>Galaxy Power Built for Your Routine</h2>
+        <p>Crisp displays, pro-grade cameras, and all-day battery for work, gaming, and travel.</p>
+        <a href="#phones" class="btn">View Phones</a>
+    </div>
+
+    <section id="phones">
+        <h2 class="heading">Our Phones</h2>
+        <div class="grid">
+
+            <div class="card">
+                <img class="contain" src="https://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/i/s/g/-resized-original-imahgfmzraymrnrg.jpeg?q=70" alt="Galaxy S25 Ultra">
+                <h3>Galaxy S25 Ultra</h3>
+                <p class="info">6.9" AMOLED &middot; S Pen</p>
+                <p class="price">&#8377;1,19,999</p>
+                <button type="button" class="btn">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.samsung.com/in/smartphones/galaxy-s25/images/galaxy-s25-features-kv.jpg?imbypass=true" alt="Galaxy S25">
+                <h3>Galaxy S25</h3>
+                <p class="info">6.2" AMOLED &middot; 50MP</p>
+                <p class="price">&#8377;80,999</p>
+                <button type="button" class="btn">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.samsung.com/in/smartphones/galaxy-z-fold8/images/galaxy-z-fold8-features-one-ui-mo.jpg?imbypass=true" alt="Galaxy Z Fold7">
+                <h3>Galaxy Z Fold7</h3>
+                <p class="info">Foldable &middot; Multi-View</p>
+                <p class="price">&#8377;1,74,999</p>
+                <button type="button" class="btn">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="reviews">
+        <h2 class="heading">Customer Reviews</h2>
+        <div class="reviews-box">
+
+            <div class="review">
+                <p>"Galaxy S25 Ultra camera and S Pen feel super smooth for daily notes and photos."</p>
+                <h4>- Rohan Verma</h4>
+            </div>
+
+            <div class="review">
+                <p>"Galaxy S25 is compact, fast, and easy to carry on trips without any lag."</p>
+                <h4>- Ananya Nair</h4>
+            </div>
+
+            <div class="review">
+                <p>"Galaxy Z Fold7 big screen makes reading and multitasking much easier on trains."</p>
+                <h4>- Kabir Malhotra</h4>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p><b>Samsung Shop</b> &copy; 2026 All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
