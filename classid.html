@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABES Engineering College - Student ID Card</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #e5e7eb;
+      font-family: Arial, Helvetica, sans-serif;
+      padding: 24px;
+    }
+
+    .id-card {
+      width: 340px;
+      min-height: 540px;
+      background: linear-gradient(160deg, #ffffff 0%, #f3f4f6 100%);
+      border-radius: 16px;
+      border: 1px solid #d1d5db;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.16);
+      padding: 20px 24px 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #1f2937;
+    }
+
+    .card-header {
+      width: 100%;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .crest-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .crest-svg {
+      width: 56px;
+      height: 66px;
+    }
+
+    .estd {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #1f2937;
+      margin-top: 2px;
+    }
+
+    .college-title {
+      text-align: center;
+      line-height: 1.05;
+    }
+
+    .abes-wordmark {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 48px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #7c181d;
+      text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.12);
+    }
+
+    .college-sub {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: #7c181d;
+      margin-top: 2px;
+    }
+
+    .college-code {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #7c181d;
+      margin-top: 3px;
+    }
+
+    .photo-box {
+      width: 132px;
+      height: 160px;
+      border: 1.5px solid #1f2937;
+      background: #88040b;
+      overflow: hidden;
+      margin-top: 2px;
+      margin-bottom: 10px;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 49% 0%;
+      transform: scale(2.4);
+      transform-origin: 49% 3%;
+      display: block;
+    }
+
+    .identity {
+      text-align: center;
+    }
+
+    .student-name {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: #111827;
+    }
+
+    .student-course {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #1f2937;
+      margin-top: 2px;
+    }
+
+    .divider {
+      width: 82%;
+      border: none;
+      height: 2px;
+      background: #1f2937;
+      margin: 8px 0 12px;
+      box-shadow: 0 1px 1px rgba(0, 0, 0, 0.15);
+    }
+
+    .details {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 118px 10px 1fr;
+      row-gap: 4px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #1f2937;
+      margin-bottom: 16px;
+    }
+
+    .details dt {
+      letter-spacing: 0.2px;
+    }
+
+    .details .colon {
+      text-align: center;
+    }
+
+    .details .val {
+      padding-left: 2px;
+    }
+
+    .barcode-wrap {
+      width: 86%;
+      margin: 2px 0 6px;
+    }
+
+    .barcode-svg {
+      width: 100%;
+      height: 22px;
+      display: block;
+    }
+
+    .card-footer {
+      width: 100%;
+      display: flex;
+      justify-content: flex-end;
+      padding-right: 10px;
+      margin-top: auto;
+    }
+
+    .signature-block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .signature-svg {
+      width: 66px;
+      height: 26px;
+      margin-bottom: -4px;
+    }
+
+    .registrar-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #1f2937;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="id-card" aria-label="Student ID Card">
+      <header class="card-header">
+        <div class="crest-wrap">
+          <svg
+            class="crest-svg"
+            viewBox="0 0 100 120"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M8 8 H92 V64 C92 92 50 112 50 112 C50 112 8 92 8 64 Z"
+              fill="#6e1216"
+              stroke="#d4a017"
+              stroke-width="3.5"
+            />
+            <path d="M11 11 H89 V33 H11 Z" fill="#5a0d10" />
+            <text
+              x="50"
+              y="27"
+              text-anchor="middle"
+              fill="#f3c13a"
+              font-family="Georgia, serif"
+              font-size="17"
+              font-weight="700"
+              letter-spacing="1"
+            >
+              ABES
+            </text>
+            <circle cx="50" cy="67" r="24" fill="#f2b705" stroke="#8a1c1c" stroke-width="2" />
+            <circle cx="50" cy="67" r="18" fill="#8a1c1c" />
+            <circle cx="50" cy="67" r="14" fill="#f6c83b" />
+            <circle
+              cx="50"
+              cy="67"
+              r="21"
+              fill="none"
+              stroke="#6e1216"
+              stroke-width="2.5"
+              stroke-dasharray="3 3"
+            />
+            <path
+              d="M39 72 Q44.5 67 50 71 Q55.5 67 61 72 L61 75 Q55.5 70 50 74 Q44.5 70 39 75 Z"
+              fill="#6e1216"
+            />
+            <path d="M44 65 A6 6 0 0 1 56 65 Z" fill="#d94e1f" />
+          </svg>
+          <span class="estd">Estd.2000</span>
+        </div>
+
+        <div class="college-title">
+          <h1 class="abes-wordmark">ABES</h1>
+          <p class="college-sub">Engineering College</p>
+          <p class="college-code">College Code 032</p>
+        </div>
+      </header>
+
+      <div class="photo-box">
+        <img src="photo.png" width="170" height="220">
+      </div>
+
+      <div class="identity">
+        <h2 class="student-name">GAURANSH</h2>
+        <p class="student-course">B.TECH (ECE)</p>
+      </div>
+
+      <hr class="divider" />
+
+      <dl class="details">
+        <dt>ADMISSION NO.</dt>
+        <dd class="colon">:</dd>
+        <dd class="val">2026B03110164</dd>
+
+        <dt>DOB</dt>
+        <dd class="colon">:</dd>
+        <dd class="val">10-10-2008</dd>
+
+        <dt>BLOOD GROUP</dt>
+        <dd class="colon">:</dd>
+        <dd class="val">A+</dd>
+
+        <dt>HOSTEL</dt>
+        <dd class="colon">:</dd>
+        <dd class="val">No</dd>
+
+        <dt>VALID TILL</dt>
+        <dd class="colon">:</dd>
+        <dd class="val">31.07.2030</dd>
+      </dl>
+
+      
+        
+          <g fill="#111111">
+            <rect x="2" y="0" width="2" height="26" />
+            <rect x="6" y="0" width="1" height="26" />
+            <rect x="10" y="0" width="3" height="26" />
+            <rect x="16" y="0" width="1" height="26" />
+            <rect x="19" y="0" width="2" height="26" />
+            <rect x="24" y="0" width="4" height="26" />
+            <rect x="30" y="0" width="1" height="26" />
+            <rect x="33" y="0" width="2" height="26" />
+            <rect x="38" y="0" width="1" height="26" />
+            <rect x="42" y="0" width="3" height="26" />
+            <rect x="48" y="0" width="2" height="26" />
+            <rect x="52" y="0" width="1" height="26" />
+            <rect x="56" y="0" width="3" height="26" />
+            <rect x="61" y="0" width="1" height="26" />
+            <rect x="65" y="0" width="2" height="26" />
+            <rect x="70" y="0" width="4" height="26" />
+            <rect x="76" y="0" width="1" height="26" />
+            <rect x="80" y="0" width="2" height="26" />
+            <rect x="85" y="0" width="1" height="26" />
+            <rect x="88" y="0" width="3" height="26" />
+            <rect x="94" y="0" width="2" height="26" />
+            <rect x="99" y="0" width="1" height="26" />
+            <rect x="102" y="0" width="4" height="26" />
+            <rect x="108" y="0" width="1" height="26" />
+            <rect x="112" y="0" width="2" height="26" />
+            <rect x="117" y="0" width="3" height="26" />
+            <rect x="122" y="0" width="1" height="26" />
+            <rect x="126" y="0" width="2" height="26" />
+            <rect x="131" y="0" width="1" height="26" />
+            <rect x="135" y="0" width="4" height="26" />
+            <rect x="141" y="0" width="2" height="26" />
+            <rect x="146" y="0" width="1" height="26" />
+            <rect x="149" y="0" width="3" height="26" />
+            <rect x="155" y="0" width="2" height="26" />
+            <rect x="160" y="0" width="1" height="26" />
+            <rect x="163" y="0" width="2" height="26" />
+            <rect x="168" y="0" width="3" height="26" />
+            <rect x="174" y="0" width="1" height="26" />
+            <rect x="178" y="0" width="2" height="26" />
+            <rect x="183" y="0" width="4" height="26" />
+            <rect x="189" y="0" width="1" height="26" />
+            <rect x="193" y="0" width="2" height="26" />
+            <rect x="198" y="0" width="1" height="26" />
+            <rect x="202" y="0" width="3" height="26" />
+            <rect x="208" y="0" width="2" height="26" />
+            <rect x="213" y="0" width="1" height="26" />
+            <rect x="216" y="0" width="2" height="26" />
+          </g>
+        </svg>
+      </div>
+
+      <footer class="card-footer">
+        <div class="signature-block">
+          <svg
+            class="signature-svg"
+            viewBox="0 0 90 36"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M20 33 C25 18 28 7 31 5 C33 4 30 16 28 24 M19 19 C25 16 33 14 40 13 C44 12 41 18 44 18 C47 18 49 14 52 16 C55 17 58 14 63 14"
+              fill="none"
+              stroke="#2a2a2e"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span class="registrar-label">Registrar</span>
+        </div>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
+
